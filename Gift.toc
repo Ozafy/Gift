@@ -1,0 +1,6 @@
+## Interface: 11508
+## Title: Gift
+## Version: 1.0
+## Author: Ozafy
+## Notes: Give the gift of icecream and cookies
+Gift.lua
