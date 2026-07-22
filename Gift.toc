@@ -1,6 +1,17 @@
-## Interface: 11508
+## Interface: 11509
 ## Title: Gift
 ## Version: 1.0
 ## Author: Ozafy
 ## Notes: Give the gift of icecream and cookies
+## Category: Roleplay
+## Category-deDE: Rollenspiel
+## Category-esES: Juego de rol
+## Category-esMX: Juego de rol
+## Category-frFR: Jeu de rôle
+## Category-itIT: Gioco di Ruolo
+## Category-koKR: 역할 수행
+## Category-ptBR: Interpretação de Papel
+## Category-ruRU: Ролевая игра
+## Category-zhCN: 角色扮演
+## Category-zhTW: 角色扮演
 Gift.lua
