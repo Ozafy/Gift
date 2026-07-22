@@ -3,6 +3,7 @@
 ## Version: 1.0
 ## Author: Ozafy
 ## Notes: Give the gift of icecream and cookies
+## IconTexture: Interface/Icons/inv_misc_gift_01
 ## Category: Roleplay
 ## Category-deDE: Rollenspiel
 ## Category-esES: Juego de rol
